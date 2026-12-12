@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/blinklabs-io/gouroboros v0.221.0
-	github.com/blinklabs-io/plutigo v0.13.1
+	github.com/blinklabs-io/plutigo v0.13.2
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v3 v3.0.1
 )
