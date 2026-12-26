@@ -1,4 +1,4 @@
-FROM ghcr.io/blinklabs-io/cardano-cli:11.4.0.0-2 AS cardano-cli
+FROM ghcr.io/blinklabs-io/cardano-cli:12.0.0.0-1 AS cardano-cli
 
 FROM ghcr.io/blinklabs-io/go:1.27.4-1 AS build
 
